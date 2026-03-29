@@ -1,0 +1,112 @@
+*{
+  top: 0;
+  margin: 0;
+}
+/* From Uiverse.io by vinodjangid07 */ 
+.Btn {
+  width: 140px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right,#77530a,#ffd277,#77530a,#77530a,#ffd277,#77530a);
+  background-size: 250%;
+  background-position: left;
+  color: #ffd277;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition-duration: 1s;
+  overflow: hidden;
+}
+
+.Btn::before {
+  position: absolute;
+  content: "Case study";
+  color: #ffd277;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  width: 97%;
+  height: 90%;
+  border-radius: 8px;
+  transition-duration: 1s;
+  background-color: rgba(0, 0, 0, 0.842);
+  background-size: 200%;
+}
+
+.Btn:hover {
+  background-position: right;
+  transition-duration: 1s;
+}
+
+.Btn:hover::before {
+  background-position: right;
+  transition-duration: 1s;
+}
+
+.Btn:active {
+  transform: scale(0.95);
+}
+/* .dotted-background2 {
+  background-image: radial-gradient(#fa2323 1px, transparent 1px);
+  background-size: 20px 20px;
+} */
+
+.github-card {
+  background: #0d1117;
+  padding: 20px;
+  border-radius: 12px;
+  color: #fff;
+  overflow-x: auto;
+}
+.react-activity-calendar__count{
+  display: none;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.animate-slideIn {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Trigger (closed select) */
+.workspace-select .ant-select-selector {
+  background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
+  border: none !important;
+  height: 32px !important;
+  padding: 0 14px !important;
+  border-radius: 999px !important;
+  display: flex;
+  align-items: center;
+  color: white !important;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: none !important;
+}
+
+/* Remove default border/focus */
+.workspace-select.ant-select-focused .ant-select-selector {
+  box-shadow: none !important;
+}
+
+/* Text color */
+.workspace-select .ant-select-selection-item {
+  color: white !important;
+}
+
+/* Arrow icon */
+.workspace-select .ant-select-arrow {
+  color: white !important;
+  right: 10px;
+}
+
+

@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f9fafb;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
+
+.workspace-dropdown {
+  border-radius: 12px !important;
+  padding: 6px !important;
+}
+
+
+.workspace-dropdown .ant-select-item {
+  border-radius: 8px !important;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+
+.workspace-dropdown .ant-select-item-option-active {
+  background-color: #eef2ff !important;
+}
+
+
+.workspace-dropdown .ant-select-item-option-selected {
+  background-color: #e0e7ff !important;
+  font-weight: 600;
+}
+
+.header-gradient {
+  background: linear-gradient(
+    to right,
+    #1e1b4b,
+    #312e81,
+    #403ab3,
+    #312e81,
+    #1e1b4b
+  );
+}
